@@ -1,0 +1,12 @@
+/* Snow Rider 3D (c) Hooda Math LLC */
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+body { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; touch-action: none; }
+#stage { position: fixed; left: 0; top: 0; right: 0; bottom: 0; overflow: hidden; background: #000; }
+#game { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+#loading { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: #222; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#loading.off { display: none; }
+#loading .logo { width: min(500px, 70%); height: 155px; background: url('../img/loading-logo.png') no-repeat center / contain; }
+#loading .bar { width: min(300px, 50%); height: 16px; margin-top: 18px; border: 2px solid #fff; border-radius: 10px; overflow: hidden; }
+#loadFill { width: 0; height: 100%; background: #fff; }
+#loading .msg { color: #fff; font: 600 18px/1.4 system-ui, sans-serif; padding: 24px; text-align: center; }
+#loading .site { margin-top: 22px; color: #fff; font: 900 22px/1 'Arial Black', Impact, 'Segoe UI', system-ui, sans-serif; letter-spacing: 2px; }
